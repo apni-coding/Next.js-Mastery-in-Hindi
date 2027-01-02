@@ -1,0 +1,15 @@
+
+.card h1{
+    color: red;
+    font-size: 20px;
+    border: 2px solid green;
+}
+
+.card{
+    background: gray;
+    max-width: 200px;
+}
+
+.price{
+    color: green
+}
